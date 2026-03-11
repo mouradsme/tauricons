@@ -19,7 +19,7 @@ Generate all the icons your **Tauri desktop app** needs from a single image — 
 
 ## 📸 Tauricons
 
-![Tauricons]([https://raw.githubusercontent.com/mouradsme/tauricons/main/demo/demo.gif](https://raw.githubusercontent.com/mouradsme/tauricons/master/preview.png)(https://raw.githubusercontent.com/mouradsme/tauricons/master/preview.png))
+![Tauricons](https://raw.githubusercontent.com/mouradsme/tauricons/master/preview.png)
 
 > Upload a base icon and instantly download a full icon pack ready for Tauri apps.
 
